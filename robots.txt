@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://y0o4ul.cn/sitemap.xml
